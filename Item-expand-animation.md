@@ -2,14 +2,14 @@
 
 This library offers two animations out of the box:
 
-1. Split
+#### 1. Split
 This is the default animator. It splits the list when the content is expanding. Items above the expanding item are pushed towards the top and the rest towards the bottom.
 
 ```kotlin
 recyclerView.itemExpandAnimator = ItemExpandAnimator.split()
 ```
 
-2. Scale
+#### 2. Scale
 This animator is work in progress. It’s supposed to mimic the Reply case study app.
 
 ### Make your own
