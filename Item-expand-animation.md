@@ -9,6 +9,8 @@ This is the default animator. It splits the list when the content is expanding. 
 recyclerView.itemExpandAnimator = ItemExpandAnimator.split()
 ```
 
+TODO: Video
+
 #### 2. Scale
 I'm yet to add this, but it's supposed to mimic the [Reply](https://material.io/design/material-studies/reply.html) case study app. If you're interested in adding this, I'd appreciate a PR.
 
