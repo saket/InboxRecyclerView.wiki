@@ -1,6 +1,6 @@
 **Intercept gesture**
 
-`ExpandablePageLayout` currently does not understand nested scrolling, so if the content contains scrollable child Views, the pull-to-collapse gesture can be intercepted manually. 
+`ExpandablePageLayout` currently does not understand nested scrolling, so if the content contains scrollable child Views, the pull-to-collapse gesture will have to be intercepted manually. 
 
 ```kotlin
 expandablePage.pullToCollapseInterceptor = { downX, downY, upwardPull ->
