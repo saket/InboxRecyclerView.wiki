@@ -1,1 +1,9 @@
-WIP
+`InboxRecyclerView` applies a soft tint on the list when its covered. When the content page is pulled, the tint is faded away to give a visual indication when the page can be released to collapse.
+
+It’s also encouraged that apps to find creative ways of communicating this to the user. [Dank](https://saket.me/dank), for example, uses the status bar color to indicate when the content is eligible for collapse.
+
+By default, a black tint with a maximum opacity of 15% is applied on the list items. This can be customized by using,
+
+```kotlin
+recyclerView.tintPainter = TintPainter.uncoveredArea(color = Color.WHITE, intensity = 0.65F)
+```
