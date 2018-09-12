@@ -1,4 +1,4 @@
-`InboxRecyclerView`  uses a class called `ItemExpandAnimator` for moving the list items while the content is expanding, collapsing or being pulled.
+`InboxRecyclerView`  uses a class called [ItemExpandAnimator](https://github.com/saket/InboxRecyclerView/blob/master/expand/src/main/java/me/saket/expand/animation/ItemExpandAnimator.kt) for moving the list items while the content is expanding, collapsing or being pulled.
 
 This library offers two animations out of the box:
 
@@ -13,7 +13,7 @@ recyclerView.itemExpandAnimator = ItemExpandAnimator.split()
 This animator is work in progress. It’s supposed to mimic the [Reply](https://material.io/design/material-studies/reply.html) case study app.
 
 ### Make your own
-Creating custom animations are really easy. `ItemExpandAnimator` contains just one abstract function that is responsible for animating the items. 
+Creating custom animations are really easy. [ItemExpandAnimator](https://github.com/saket/InboxRecyclerView/blob/master/expand/src/main/java/me/saket/expand/animation/ItemExpandAnimator.kt) contains just one abstract function that is responsible for animating the items. 
 
 ```kotlin
 recyclerView.itemExpandAnimator = object : ItemExpandAnimator() {
