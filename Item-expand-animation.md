@@ -10,7 +10,7 @@ recyclerView.itemExpandAnimator = ItemExpandAnimator.split()
 ```
 
 #### 2. Scale
-This animator is work in progress. It’s supposed to mimic the Reply case study app.
+This animator is work in progress. It’s supposed to mimic the [Reply](https://material.io/design/material-studies/reply.html) case study app.
 
 ### Make your own
 Creating custom animations are really easy. `ItemExpandAnimator` contains just one abstract function that is responsible for animating the items. 
