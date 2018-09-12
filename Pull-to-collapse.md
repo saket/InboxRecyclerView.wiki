@@ -1,4 +1,4 @@
-*Intercept gesture*
+**Intercept gesture**
 
 `ExpandablePageLayout` currently does not understand nested scrolling, so if the content contains scrollable child Views, the pull-to-collapse gesture can be intercepted manually. 
 
@@ -12,7 +12,7 @@ expandablePage.pullToCollapseInterceptor = { downX, downY, upwardPull ->
 
 When the scrollable children do not consume the entire space, the `downX` and `downY` parameters can be used to check if the touch actually lies on them. See the sample app for an example.
 
-*Collapse threshold*
+**Collapse threshold**
 
 When the content is pulled and released, `ExpandablePageLayout` uses the default toolbar height as the threshold to decide if the content can be collapsed. This can be customised using,
 
