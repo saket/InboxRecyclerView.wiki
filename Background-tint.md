@@ -5,5 +5,5 @@ It’s also encouraged that apps to find creative ways of communicating this to 
 By default, a black tint with a maximum opacity of 15% is applied on the list items. This can be customized by using,
 
 ```kotlin
-recyclerView.tintPainter = TintPainter.uncoveredArea(color = Color.WHITE, intensity = 0.65F)
+recyclerView.tintPainter = TintPainter.uncoveredArea(color = Color.WHITE, opacity = 0.65F)
 ```
