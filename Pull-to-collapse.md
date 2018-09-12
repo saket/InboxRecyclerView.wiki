@@ -1,1 +1,21 @@
-WIP
+*Intercept gesture*
+
+`ExpandablePageLayout` currently does not understand nested scrolling, so if the content contains scrollable child Views, the pull-to-collapse gesture can be intercepted manually. 
+
+```kotlin
+expandablePage.pullToCollapseInterceptor = { downX, downY, upwardPull ->
+  val directionInt = if (upwardPull) +1 else -1
+  val canScrollFurther = scrollableContainer.canScrollVertically(directionInt)
+  if (canScrollFurther) InterceptResult.INTERCEPTED else InterceptResult.IGNORED
+}
+```
+
+When the scrollable children do not consume the entire space, the `downX` and `downY` parameters can be used to check if the touch actually lies on them. See the sample app for an example.
+
+*Collapse threshold*
+
+When the content is pulled and released, `ExpandablePageLayout` uses the default toolbar height as the threshold to decide if the content can be collapsed. This can be customised using,
+
+```kotlin
+expandablePage.pullToCollapseThresholdDistance = THRESHOLD_IN_PIXELS
+```
