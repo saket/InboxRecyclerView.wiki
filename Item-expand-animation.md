@@ -25,4 +25,4 @@ recyclerView.itemExpandAnimator = object : ItemExpandAnimator() {
 }
 ```
 
-The existing animators are also open classes so you could, if possible, extend them and customize as needed.
+The existing animators are also open classes so you can simply extend them and customize as needed.
