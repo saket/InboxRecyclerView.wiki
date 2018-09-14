@@ -4,10 +4,10 @@
 
 There are four different states:
 
-- PageState.COLLAPSING
-- PageState.COLLAPSED
-- PageState.EXPANDING
-- PageState.EXPANDED
+- `PageState.COLLAPSING`
+- `PageState.COLLAPSED`
+- `PageState.EXPANDING`
+- `PageState.EXPANDED`
 
 These can be accessed using `ExpandablePage.currentState` or by registering callbacks,
 
