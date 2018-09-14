@@ -2,7 +2,7 @@
 
 ![](https://github.com/saket/InboxRecyclerView/blob/master/images/background_tint.gif)
 
-It’s also encouraged that apps to find creative ways of communicating this to the user. [Dank](https://saket.me/dank), for example, uses the status bar color to indicate when the content is eligible for collapse.
+It’s also encouraged that apps find other creative ways of communicating this to the user. [Dank](https://saket.me/dank), for example, uses the status bar color to indicate when the content is eligible for collapse.
 
 ![](https://github.com/saket/InboxRecyclerView/blob/master/images/status_bar_tint.gif)
 
