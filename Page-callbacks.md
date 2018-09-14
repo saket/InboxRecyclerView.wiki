@@ -31,21 +31,13 @@ expandablePage.addStateChangeCallbacks(object:  SimplePageStateChangeCallbacks()
 ```kotlin
 class Screen(context: Context) : ExpandablePageLayout(context) {
   
-  override fun onPageAboutToExpand(expandAnimDuration: Long) {
-    // For rent.
-  }
+  override fun onPageAboutToExpand(expandAnimDuration: Long) {}
 
-  override fun onPageExpanded() {
-    // For rent.
-  }
+  override fun onPageExpanded() {}
 
-  override fun onPageAboutToCollapse(collapseAnimDuration: Long) {
-    // For rent.
-  }
+  override fun onPageAboutToCollapse(collapseAnimDuration: Long) {}
 
-  override fun onPageCollapsed() {
-    // For rent.
-  }
+  override fun onPageCollapsed() {}
 }
 ```
 
