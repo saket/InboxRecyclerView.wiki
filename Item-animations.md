@@ -12,7 +12,7 @@ recyclerView.itemExpandAnimator = ItemExpandAnimator.split()
 TODO: Video
 
 #### 2. Scale
-I'm yet to add this, but it's supposed to mimic the [Reply](https://material.io/design/material-studies/reply.html) case study app. If you're interested in adding this, I'd appreciate a PR.
+I'm yet to add this, but the plan is to mimic the animations used in [Reply](https://material.io/design/material-studies/reply.html). If you're interested in adding this, I'd appreciate a PR.
 
 ### Make your own
 Creating custom animations are really easy. [ItemExpandAnimator](https://github.com/saket/InboxRecyclerView/blob/master/expand/src/main/java/me/saket/expand/animation/ItemExpandAnimator.kt) contains just one abstract function that is responsible for animating the items. 
