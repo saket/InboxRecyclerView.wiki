@@ -10,7 +10,7 @@ expandablePage.pullToCollapseInterceptor = { downX, downY, upwardPull ->
 }
 ```
 
-When the scrollable children do not consume the entire space, the `downX` and `downY` parameters can be used to check if the touch actually lies on them. See the sample app for an example.
+When the scrollable children do not consume the entire space, the `downX` and `downY` parameters can be used to check if the touch actually lies on them. See the [sample app](https://github.com/saket/InboxRecyclerView/blob/cebf081d9398059ecaa9f04909ff3e9c48afd9cf/sample/src/main/java/me/saket/inboxrecyclerview/sample/email/EmailThreadFragment.kt#L65) for an example.
 
 ### Collapse threshold
 
