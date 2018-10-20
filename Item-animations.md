@@ -1,3 +1,5 @@
+### Animations
+
 `InboxRecyclerView`  uses a class called [ItemExpandAnimator](https://github.com/saket/InboxRecyclerView/blob/master/expand/src/main/java/me/saket/expand/animation/ItemExpandAnimator.kt) for moving the list items while the content is expanding, collapsing or being pulled.
 
 This library offers two animations out of the box:
@@ -28,3 +30,11 @@ recyclerView.itemExpandAnimator = object : ItemExpandAnimator() {
 ```
 
 The existing animators are also open classes so you can simply extend them and customize as needed.
+
+### Duration and Interpolator
+By default, a duration of 250ms and the `FastOutSlowInInterpolator()` interpolator are used for item animations. This can be changed using,
+
+```kotlin
+expandablePageLayout.animationDurationMillis = CUSTOM_DURATION
+expandablePageLayout.animationInterpolator = CUSTOM_INTERPOLATOR
+```
