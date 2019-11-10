@@ -12,7 +12,7 @@ There are four different states:
 These can be accessed using `ExpandablePage.currentState` or by registering callbacks,
 
 ```kotlin
-expandablePage.addStateChangeCallbacks(object:  SimplePageStateChangeCallbacks() {
+expandablePage.addStateChangeCallbacks(object: SimplePageStateChangeCallbacks() {
 
   override fun onPageAboutToExpand(expandAnimDuration: Long) {}
 
