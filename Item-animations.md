@@ -14,10 +14,19 @@ recyclerView.itemExpandAnimator = ItemExpandAnimator.split()
 TODO: Video
 
 #### 2. Scale
-I'm yet to add this, but the plan is to mimic the animations used in [Reply](https://material.io/design/material-studies/reply.html). If you're interested in adding this, I'd appreciate a PR.
+This animator mimics the animation used in [Reply](https://material.io/design/material-studies/reply.html).
+By default, this scales down the background but also allows you to disable the scaling animation turning it into motion similar to a shared element transition.
+
+|<img src="https://github.com/saket/InboxRecyclerView/blob/master/images/item_scale_enabled.gif" width="250"/>|<img src="https://github.com/saket/InboxRecyclerView/blob/master/images/item_scale_disabled.gif" width="250"/>|
+|:---:|:---:|
+|scaleBackground = true|scaleBackground = false|
+
+```kotlin
+recyclerView.itemExpandAnimator = ItemExpandAnimator.scale(scaleBackground = true)
+```
 
 ### Make your own
-Creating custom animations are really easy. [ItemExpandAnimator](https://github.com/saket/InboxRecyclerView/blob/master/expand/src/main/java/me/saket/expand/animation/ItemExpandAnimator.kt) contains just one abstract function that is responsible for animating the items. 
+Creating custom animations is really easy. [ItemExpandAnimator](https://github.com/saket/InboxRecyclerView/blob/master/expand/src/main/java/me/saket/expand/animation/ItemExpandAnimator.kt) contains just one abstract function that is responsible for animating the items. 
 
 ```kotlin
 recyclerView.itemExpandAnimator = object : ItemExpandAnimator() {
