@@ -1,6 +1,8 @@
+`ExpandablePageLayout` is nested scrolling aware. Its pull-to-collapse gesture will work seamlessly with your scrollable content as long as you use widgets that support nested scrolling such as `NestedScrollView`, `RecyclerView`, etc.
+
 ### Intercept gesture
 
-`ExpandablePageLayout` currently does not understand nested scrolling, so if the content contains scrollable child Views, the pull-to-collapse gesture will have to be intercepted manually. 
+In case nested scrolling isn’t supported by your layout, the pull-to-collapse gesture can be intercepted manually:
 
 ```kotlin
 expandablePage.pullToCollapseInterceptor = { downX, downY, upwardPull ->
@@ -10,7 +12,7 @@ expandablePage.pullToCollapseInterceptor = { downX, downY, upwardPull ->
 }
 ```
 
-When the scrollable children do not consume the entire space, the `downX` and `downY` parameters can be used to check if the touch actually lies on them. See the [sample app](https://github.com/saket/InboxRecyclerView/blob/cebf081d9398059ecaa9f04909ff3e9c48afd9cf/sample/src/main/java/me/saket/inboxrecyclerview/sample/email/EmailThreadFragment.kt#L65) for an example.
+When the scrollable content does not consume the entire space, the `downX` and `downY` parameters can be used to check if the touch actually lies on them. 
 
 ### Collapse threshold
 
